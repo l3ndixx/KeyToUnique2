@@ -1,8 +1,8 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
-import { MeshGradient } from "@paper-design/shaders-react"
 import { siInstagram, siTiktok, siTelegram, siWhatsapp } from "simple-icons"
+import InteractiveNeuralVortex from "@/components/ui/interactive-neural-vortex-background"
 
 export default function DemoOne() {
   const speed = 1.0
@@ -193,13 +193,10 @@ export default function DemoOne() {
   }, [])
 
   return (
-    <div ref={sceneRef} className="relative h-screen w-full overflow-hidden bg-[#0a0a0a]">
-      <MeshGradient
-        className="absolute inset-0 h-full w-full"
-        colors={["#000000", "#1a1a1a", "#333333", "#ffffff"]}
-        speed={speed}
-      />
+    <div ref={sceneRef} className="relative h-screen w-full overflow-hidden">
+      <InteractiveNeuralVortex />
 
+      <div className="relative z-10 h-full w-full">
       <div className="pointer-events-none absolute inset-0">
         <div
           className="absolute left-1/3 top-1/4 h-32 w-32 animate-pulse rounded-full bg-gray-800/5 blur-3xl"
@@ -215,7 +212,7 @@ export default function DemoOne() {
         />
       </div>
 
-      <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center">
+      <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center pb-24">
         <div
           className="pointer-events-auto isolate"
           style={{
@@ -404,13 +401,13 @@ export default function DemoOne() {
         >
           <span ref={membersTextRef}>0+ ДОВОЛЬНЫХ КЛИЕНТОВ</span>
         </div>
-        <div className="pointer-events-auto mt-[25px] flex w-[min(320px,90vw)] flex-col gap-[8px]">
+        <div className="pointer-events-auto mt-[16px] flex w-[min(312px,90vw)] flex-col gap-[7px]">
           <a
             href="https://www.instagram.com/keytounique/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Instagram"
-            className="relative flex h-[44px] w-full items-center justify-center rounded-[6px] border border-[#E1306C] bg-[rgba(225,48,108,0.08)] transition-colors duration-200 hover:bg-[rgba(225,48,108,0.18)]"
+            className="relative flex h-[42px] w-full items-center justify-center rounded-[6px] border border-[#E1306C] bg-[rgba(225,48,108,0.08)] transition-colors duration-200 hover:bg-[rgba(225,48,108,0.18)]"
           >
             <svg
               viewBox="0 0 24 24"
@@ -425,9 +422,9 @@ export default function DemoOne() {
             <span
               style={{
                 fontFamily: "Orbitron, sans-serif",
-                fontSize: "11px",
+                fontSize: "10.5px",
                 fontWeight: 600,
-                letterSpacing: "0.2em",
+                letterSpacing: "0.18em",
                 color: "#E1306C",
               }}
             >
@@ -439,7 +436,7 @@ export default function DemoOne() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="TikTok"
-            className="relative flex h-[44px] w-full items-center justify-center rounded-[6px] border border-[#ffffff] bg-[rgba(255,255,255,0.05)] transition-colors duration-200 hover:bg-[rgba(255,255,255,0.12)]"
+            className="relative flex h-[42px] w-full items-center justify-center rounded-[6px] border border-[#ffffff] bg-[rgba(255,255,255,0.05)] transition-colors duration-200 hover:bg-[rgba(255,255,255,0.12)]"
           >
             <span className="absolute left-4 h-4 w-4">
               <svg
@@ -468,9 +465,9 @@ export default function DemoOne() {
             <span
               style={{
                 fontFamily: "Orbitron, sans-serif",
-                fontSize: "11px",
+                fontSize: "10.5px",
                 fontWeight: 600,
-                letterSpacing: "0.2em",
+                letterSpacing: "0.18em",
                 color: "#ffffff",
               }}
             >
@@ -482,7 +479,7 @@ export default function DemoOne() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Telegram"
-            className="relative flex h-[44px] w-full items-center justify-center rounded-[6px] border border-[#29A8EB] bg-[rgba(41,168,235,0.08)] transition-colors duration-200 hover:bg-[rgba(41,168,235,0.18)]"
+            className="relative flex h-[42px] w-full items-center justify-center rounded-[6px] border border-[#29A8EB] bg-[rgba(41,168,235,0.08)] transition-colors duration-200 hover:bg-[rgba(41,168,235,0.18)]"
           >
             <svg
               viewBox="0 0 24 24"
@@ -497,9 +494,9 @@ export default function DemoOne() {
             <span
               style={{
                 fontFamily: "Orbitron, sans-serif",
-                fontSize: "11px",
+                fontSize: "10.5px",
                 fontWeight: 600,
-                letterSpacing: "0.2em",
+                letterSpacing: "0.18em",
                 color: "#29A8EB",
               }}
             >
@@ -511,7 +508,7 @@ export default function DemoOne() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="WhatsApp"
-            className="relative flex h-[44px] w-full items-center justify-center rounded-[6px] border border-[#25D366] bg-[rgba(37,211,102,0.08)] transition-colors duration-200 hover:bg-[rgba(37,211,102,0.18)]"
+            className="relative flex h-[42px] w-full items-center justify-center rounded-[6px] border border-[#25D366] bg-[rgba(37,211,102,0.08)] transition-colors duration-200 hover:bg-[rgba(37,211,102,0.18)]"
           >
             <svg
               viewBox="0 0 24 24"
@@ -526,9 +523,9 @@ export default function DemoOne() {
             <span
               style={{
                 fontFamily: "Orbitron, sans-serif",
-                fontSize: "11px",
+                fontSize: "10.5px",
                 fontWeight: 600,
-                letterSpacing: "0.2em",
+                letterSpacing: "0.18em",
                 color: "#25D366",
               }}
             >
@@ -536,6 +533,43 @@ export default function DemoOne() {
             </span>
           </a>
         </div>
+      </div>
+      <div className="pointer-events-none absolute bottom-4 left-1/2 z-20 -translate-x-1/2">
+      <div className="pointer-events-auto rounded-[8px] border border-white/15 bg-black/35 px-4 py-2 backdrop-blur-sm">
+        <div
+          style={{
+            fontFamily: "Orbitron, sans-serif",
+            fontSize: "10px",
+            fontWeight: 600,
+            letterSpacing: "0.22em",
+            textTransform: "uppercase",
+            color: "#bdb9b3",
+            textAlign: "center",
+          }}
+        >
+          Поддержка WhatsApp
+        </div>
+        <a
+          href="https://wa.me/77056061551"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{
+            display: "block",
+            marginTop: "4px",
+            fontFamily: "Orbitron, sans-serif",
+            fontSize: "11px",
+            fontWeight: 700,
+            letterSpacing: "0.15em",
+            color: "#25D366",
+            textAlign: "center",
+            textDecoration: "none",
+            textShadow: "0 0 8px rgba(37,211,102,0.45)",
+          }}
+        >
+          +7 705 606 15 51
+        </a>
+      </div>
+      </div>
       </div>
     </div>
   )
